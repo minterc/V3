@@ -13,7 +13,7 @@ dependencies:
 
   # Сеть
   http: ^1.2.1
-  web_socket_channel: ^2.4.5
+  web_socket_channel: ^3.0.3
   crypto: ^3.0.3 # HMAC SHA256 подпись запросов к MEXC
 
   # Графики (свечи + линии) и TradingView WebView
@@ -32,7 +32,7 @@ dependencies:
   workmanager: ^0.5.2
 
   # Сохранение/шаринг изображений графика
-  share_plus: ^10.0.2
+  share_plus: ^10.0.0
   path_provider: ^2.1.4
 
   # Утилиты
